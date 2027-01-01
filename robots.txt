@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alaminhossainbhabli.github.io/pixdrava-privacy/sitemap.xml
