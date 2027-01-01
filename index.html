@@ -3,331 +3,285 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Pixdrava</title>
-  <meta name="description" content="Official Privacy Policy for Pixdrava — free, ad-free, offline-first Android gallery, photo editor, AES-256 encrypted vault, and media player." />
+  <meta name="google-site-verification" content="Goxk9NZyFwa8eM_mIzVNIt4QbP9lvauFGKtZnBAw6Rs" />
+  <meta name="description" content="Official Privacy Policy for Pixdrava (com.alamin.pixdrava) — a free, ad-free, offline-first Android gallery, photo editor, AES-256 encrypted vault, video player, and background audio player." />
+  <meta property="og:title" content="Privacy Policy — Pixdrava" />
+  <meta property="og:description" content="Zero data collection, zero ads, and AES-256 local encryption. Read Pixdrava's complete privacy policy." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alaminhossainbhabli.github.io/pixdrava-privacy/" />
   <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+  <title>Privacy Policy — Pixdrava</title>
   <style>
     :root {
       --bg: #060a14;
-      --surface: #0e1628;
-      --surface-2: #121d33;
-      --border: #1e2d4a;
-      --text: #f8fafc;
+      --surface: rgba(13, 22, 38, 0.82);
+      --surface-solid: #0d1626;
+      --border: rgba(52, 211, 153, 0.18);
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --text: #f1f5f9;
       --muted: #94a3b8;
-      --body: #d5e3f7;
-      --emerald: #00e5a0;
-      --cyan: #00d2f2;
-      --violet: #7c69ff;
+      --emerald: #34d399;
+      --cyan: #38bdf8;
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       background:
-        radial-gradient(620px 320px at 50% -40px, rgba(0, 229, 160, 0.14), transparent 70%),
-        radial-gradient(480px 260px at 90% 10%, rgba(124, 105, 255, 0.12), transparent 70%),
+        radial-gradient(circle at 12% 10%, rgba(16, 185, 129, 0.16), transparent 36%),
+        radial-gradient(circle at 88% 8%, rgba(56, 189, 248, 0.14), transparent 38%),
         var(--bg);
       color: var(--text);
-      line-height: 1.65;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.68;
+      padding: 28px 16px 56px;
+      min-height: 100vh;
     }
-    .wrap {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 28px 16px 64px;
-    }
+    .wrap { max-width: 860px; margin: 0 auto; }
     .hero {
-      background: linear-gradient(145deg, #0f1b2e 0%, #0b1322 100%);
-      border: 1px solid rgba(0, 229, 160, 0.28);
-      border-radius: 22px;
-      padding: 28px 22px;
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.42);
-      margin-bottom: 18px;
-    }
-    .hero-img-wrap {
-      width: 96px;
-      height: 96px;
-      border-radius: 22px;
-      padding: 3px;
-      background: linear-gradient(135deg, var(--emerald), var(--cyan));
-      flex-shrink: 0;
-      box-shadow: 0 0 28px rgba(0, 229, 160, 0.28);
-    }
-    .hero-img-wrap img {
-      width: 100%;
-      height: 100%;
-      border-radius: 19px;
-      object-fit: cover;
-      display: block;
-      background: #060a14;
-    }
-    .hero-copy {
-      flex: 1;
-      min-width: 220px;
-    }
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--emerald);
-      margin-bottom: 6px;
-    }
-    .hero h1 {
-      margin: 0;
-      font-size: 1.75rem;
-      line-height: 1.18;
-      letter-spacing: -0.02em;
-    }
-    .hero p {
-      margin: 8px 0 0;
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-    .badges {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-top: 12px;
-    }
-    .badge {
-      font-size: 0.76rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(0, 229, 160, 0.1);
-      color: #a7f3d0;
-      border: 1px solid rgba(0, 229, 160, 0.28);
-    }
-    .nav {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 18px;
-    }
-    .nav a {
-      text-decoration: none;
-      color: var(--text);
       background: var(--surface);
       border: 1px solid var(--border);
-      padding: 9px 15px;
-      border-radius: 11px;
-      font-size: 0.88rem;
+      border-radius: 24px;
+      padding: 32px 26px;
+      text-align: center;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      margin-bottom: 20px;
+    }
+    .hero img {
+      width: 88px;
+      height: 88px;
+      border-radius: 22px;
+      object-fit: cover;
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      box-shadow: 0 12px 30px rgba(16, 185, 129, 0.28);
+      margin-bottom: 16px;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 12px;
       font-weight: 600;
-      transition: transform 0.15s ease, border-color 0.15s ease;
+      letter-spacing: 0.04em;
+      color: #a7f3d0;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.34);
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
     }
-    .nav a:hover {
-      border-color: var(--emerald);
-      transform: translateY(-1px);
+    h1 {
+      font-size: clamp(26px, 5vw, 36px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(90deg, #ffffff 0%, #bae6fd 55%, #6ee7b7 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
     }
-    .nav a.primary {
-      background: linear-gradient(90deg, var(--emerald), var(--cyan));
-      border-color: transparent;
-      color: #031214;
-      font-weight: 700;
+    .subtitle { color: var(--muted); font-size: 14px; margin-bottom: 20px; }
+    .nav-row {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary {
+      background: linear-gradient(135deg, #10b981, #0ea5e9);
+      color: #041016;
+    }
+    .btn-ghost {
+      background: rgba(148, 163, 184, 0.1);
+      color: #e2e8f0;
+      border: 1px solid var(--border-subtle);
     }
     .trust-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
       gap: 12px;
       margin-bottom: 20px;
     }
     .trust-card {
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-subtle);
       border-radius: 16px;
-      padding: 16px;
+      padding: 14px 16px;
+      text-align: center;
     }
-    .trust-card strong {
-      display: block;
-      font-size: 0.96rem;
-      color: var(--emerald);
-      margin-bottom: 4px;
-    }
-    .trust-card span {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-    section {
+    .trust-card strong { display: block; color: var(--emerald); font-size: 14px; margin-bottom: 2px; }
+    .trust-card span { color: var(--muted); font-size: 12.5px; }
+    .card {
       background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 20px 22px;
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 22px 24px;
       margin-bottom: 14px;
     }
-    h2 {
-      margin: 0 0 10px;
-      font-size: 1.08rem;
-      color: var(--cyan);
+    .card h2 {
+      font-size: 17px;
+      color: #f8fafc;
       display: flex;
       align-items: center;
       gap: 10px;
+      margin-bottom: 10px;
     }
-    h2 .num {
+    .num {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      width: 24px;
-      height: 24px;
-      border-radius: 7px;
-      font-size: 0.78rem;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      background: rgba(52, 211, 153, 0.15);
+      color: var(--emerald);
+      font-size: 13px;
       font-weight: 700;
-      background: rgba(0, 210, 242, 0.14);
-      color: var(--cyan);
-      border: 1px solid rgba(0, 210, 242, 0.3);
+      flex-shrink: 0;
     }
-    p, li {
-      color: var(--body);
-      font-size: 0.94rem;
-      margin: 6px 0;
-    }
-    ul {
-      padding-left: 20px;
-      margin: 8px 0 0;
-    }
+    p, li { color: #cbd5e1; font-size: 14.5px; }
+    ul { padding-left: 20px; margin-top: 8px; }
     li { margin-bottom: 6px; }
     code {
-      background: #080f1d;
-      border: 1px solid var(--border);
-      padding: 2px 7px;
+      background: rgba(56, 189, 248, 0.12);
+      color: #bae6fd;
+      padding: 1px 6px;
       border-radius: 6px;
-      font-size: 0.84rem;
-      color: var(--emerald);
+      font-size: 12.5px;
     }
-    .contact-box {
-      background: var(--surface-2);
-      border: 1px solid rgba(0, 229, 160, 0.25);
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin-top: 8px;
-    }
-    a.mail {
-      color: var(--emerald);
-      text-decoration: none;
-      font-weight: 600;
-    }
+    a.link { color: var(--cyan); text-decoration: none; font-weight: 500; }
+    a.link:hover { text-decoration: underline; }
     footer {
       text-align: center;
       color: var(--muted);
-      font-size: 0.84rem;
-      margin-top: 30px;
+      font-size: 13px;
+      margin-top: 28px;
       padding-top: 18px;
-      border-top: 1px solid var(--border);
-    }
-    @media (max-width: 520px) {
-      .hero { flex-direction: column; text-align: center; }
-      .badges, .nav { justify-content: center; }
-      .hero h1 { font-size: 1.5rem; }
+      border-top: 1px solid var(--border-subtle);
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
+  <main class="wrap">
     <header class="hero">
-      <div class="hero-img-wrap">
-        <img src="privacy_icon.png" alt="Pixdrava Privacy Shield" onerror="this.style.display='none'" />
-      </div>
-      <div class="hero-copy">
-        <span class="eyebrow">Official Privacy Policy</span>
-        <h1>Pixdrava</h1>
-        <p>Effective Date: January 1, 2027 &bull; Package: <code>com.alamin.pixdrava</code></p>
-        <div class="badges">
-          <span class="badge">100% Offline-First</span>
-          <span class="badge">No Ads</span>
-          <span class="badge">AES-256 Vault</span>
-          <span class="badge">No Account Needed</span>
-        </div>
+      <img src="privacy_icon.png" alt="Pixdrava Privacy Shield" />
+      <div><span class="pill">OFFLINE-FIRST · ZERO DATA COLLECTION · AD-FREE</span></div>
+      <h1>Privacy Policy — Pixdrava</h1>
+      <p class="subtitle">
+        Package: <strong>com.alamin.pixdrava</strong> &nbsp;·&nbsp;
+        Version: <strong>1.0</strong> &nbsp;·&nbsp;
+        Effective: <strong>January 1, 2027</strong>
+      </p>
+      <div class="nav-row">
+        <a class="btn btn-primary" href="download.html">Download Pixdrava APK</a>
+        <a class="btn btn-ghost" href="https://github.com/alaminhossainbhabli/pixdrava-privacy/releases/latest">Release &amp; SHA-256</a>
       </div>
     </header>
 
-    <nav class="nav">
-      <a class="primary" href="download.html">Download Pixdrava APK</a>
-      <a href="#data">Data &amp; Vault</a>
-      <a href="#permissions">Permissions</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <section class="trust-grid" aria-label="Privacy Highlights">
+      <div class="trust-card"><strong>Zero Data Sent</strong><span>No personal data leaves your phone</span></div>
+      <div class="trust-card"><strong>AES-256 Vault</strong><span>Encrypted private local storage</span></div>
+      <div class="trust-card"><strong>No Ads or Trackers</strong><span>Zero advertising or analytics SDKs</span></div>
+      <div class="trust-card"><strong>No Account Needed</strong><span>Works directly offline</span></div>
+    </section>
 
-    <div class="trust-grid">
-      <div class="trust-card">
-        <strong>Zero Data Collection</strong>
-        <span>We do not collect, upload, track, or sell your personal info or media files.</span>
-      </div>
-      <div class="trust-card">
-        <strong>On-Device Encryption</strong>
-        <span>Private Album files are secured locally with AES-256 plus PIN, pattern, or biometric lock.</span>
-      </div>
-      <div class="trust-card">
-        <strong>Minimal Network Use</strong>
-        <span>Internet access is used solely to check <code>update.json</code> for new app versions.</span>
-      </div>
-    </div>
-
-    <section>
+    <section class="card">
       <h2><span class="num">1</span> Overview</h2>
       <p>
-        <strong>Pixdrava</strong> is a free, ad-free, offline-first Android gallery, photo editor, encrypted private vault, video player, and background audio player developed by <strong>Al Amin Hossain</strong>. Your photos, videos, audio files, and preferences stay strictly on your device.
+        <strong>Pixdrava</strong> is developed by <strong>Al Amin Hossain</strong> as a free,
+        ad-free, offline-first Android gallery, photo editor, AES-256 encrypted private vault,
+        video player, and background audio player. We do not collect, sell, rent, upload, or
+        share any personal data or media files.
       </p>
     </section>
 
-    <section id="data">
-      <h2><span class="num">2</span> Data Collection &amp; Security</h2>
+    <section class="card">
+      <h2><span class="num">2</span> Limited Internet Use (Update Checks Only)</h2>
+      <p>
+        Pixdrava requests <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> solely to
+        check our public update feed
+        (<a class="link" href="https://alaminhossainbhabli.github.io/pixdrava-privacy/update.json">update.json</a>)
+        for newer app versions when your device is online. No analytics, tracking identifiers,
+        device fingerprints, or user media are ever transmitted.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="num">3</span> Permissions We Use and Why</h2>
       <ul>
-        <li><strong>No Account or Cloud Sync:</strong> Pixdrava works without sign-in, registration, or remote servers storing your media.</li>
-        <li><strong>No Ads or Trackers:</strong> The app includes zero advertising SDKs, analytics trackers, or third-party data brokers.</li>
-        <li><strong>AES-256 Private Vault:</strong> Media moved into your Private Album is encrypted locally on your device. Your PIN, pattern, and biometric/screen-lock verification never leave your phone.</li>
-        <li><strong>Update Check Only:</strong> The <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions are used exclusively to fetch <code>update.json</code> from GitHub Pages so you know when an update is ready. No personal data is sent.</li>
+        <li>
+          <strong>Media Access</strong>
+          (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>,
+          <code>READ_MEDIA_AUDIO</code>, or legacy storage permission):
+          Used exclusively to display, edit, organize, hide, restore, and play media stored on
+          your device.
+        </li>
+        <li>
+          <strong>Notifications &amp; Foreground Service</strong>
+          (<code>POST_NOTIFICATIONS</code>, <code>FOREGROUND_SERVICE</code>,
+          <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>):
+          Used solely to show background audio and video-audio playback controls.
+        </li>
+        <li>
+          <strong>Biometric Lock</strong> (optional):
+          Handled locally by the Android system prompt to unlock your Private Vault. Pixdrava
+          never reads, accesses, or stores fingerprint or biometric data.
+        </li>
       </ul>
     </section>
 
-    <section id="permissions">
-      <h2><span class="num">3</span> App Permissions</h2>
+    <section class="card">
+      <h2><span class="num">4</span> AES-256 Private Vault &amp; Local Storage</h2>
       <ul>
-        <li><strong>Photos, Videos &amp; Audio:</strong> Needed to browse, organize, edit, and play media stored locally on your device.</li>
-        <li><strong>Biometric / Device Credential:</strong> Optional, used only to unlock your Private Album and protect restoring or deleting hidden folders.</li>
-        <li><strong>Set Wallpaper:</strong> Used solely when you choose to apply a photo as your wallpaper.</li>
-        <li><strong>Foreground Service &amp; Notifications:</strong> Keeps background audio and video-audio playback running smoothly with notification controls.</li>
-        <li><strong>Internet &amp; Network State:</strong> Strictly limited to checking for app updates.</li>
+        <li>
+          <strong>Encrypted Vault:</strong> Hidden photos and videos are encrypted locally using
+          AES-256 and stored inside the app's private internal directory.
+        </li>
+        <li>
+          <strong>Preferences:</strong> Theme mode, favorites, bookmarks, and playback settings
+          remain strictly on your device.
+        </li>
+        <li>
+          <strong>Cloud Backup Disabled:</strong> Automatic cloud backup is disabled
+          (<code>allowBackup="false"</code>) to keep vault files exclusively on your phone.
+        </li>
       </ul>
     </section>
 
-    <section>
-      <h2><span class="num">4</span> Third-Party Sharing &amp; Links</h2>
+    <section class="card">
+      <h2><span class="num">5</span> Third-Party Actions &amp; Children's Privacy</h2>
       <p>
-        If you choose to share a file via Android&rsquo;s share sheet or open an external app (such as a system equalizer, email app, or download page), that third-party app&rsquo;s privacy policy governs its behavior.
+        When you tap <strong>Share</strong>, <strong>Cast</strong>, <strong>Equalizer</strong>,
+        or <strong>Email Support</strong>, Pixdrava hands off control to the external app you
+        choose, which follows its own privacy policy. Because Pixdrava collects zero personal
+        data, it does not knowingly collect information from children or any other users.
       </p>
     </section>
 
-    <section>
-      <h2><span class="num">5</span> Children&rsquo;s Privacy</h2>
+    <section class="card">
+      <h2><span class="num">6</span> Policy Updates &amp; Contact</h2>
       <p>
-        Pixdrava does not knowingly collect any personal information from anyone, including children under the age of 13.
+        If future updates change how permissions or local storage work, this page will be
+        updated with a new effective date. For questions or feedback, contact:
       </p>
-    </section>
-
-    <section>
-      <h2><span class="num">6</span> Policy Updates</h2>
-      <p>
-        We may revise this Privacy Policy as new features are introduced. Updates will be published on this page with the latest effective date.
-      </p>
-    </section>
-
-    <section id="contact">
-      <h2><span class="num">7</span> Contact Support</h2>
-      <p>For privacy questions, feedback, or support requests, reach out directly:</p>
-      <div class="contact-box">
-        <strong>Developer:</strong> Al Amin Hossain<br />
-        <strong>Email:</strong> <a class="mail" href="mailto:nirapodjatraofficial@gmail.com">nirapodjatraofficial@gmail.com</a>
-      </div>
+      <ul>
+        <li><strong>Developer:</strong> Al Amin Hossain</li>
+        <li><strong>Email:</strong> <a class="link" href="mailto:nirapodjatraofficial@gmail.com">nirapodjatraofficial@gmail.com</a></li>
+      </ul>
     </section>
 
     <footer>
-      &copy; 2027 Pixdrava &bull; Developed by Al Amin Hossain &bull; 100% Free &amp; Offline-First
+      &copy; 2027 Al Amin Hossain · Pixdrava (<code>com.alamin.pixdrava</code>) · All media stays on your device.
     </footer>
-  </div>
+  </main>
 </body>
 </html>
